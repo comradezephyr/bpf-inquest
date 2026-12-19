@@ -1,0 +1,9 @@
+[package]
+name = "bpf-inquest-btf"
+description = "Arena-backed /proc/kallsyms indexer and pure-Rust BTF parser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

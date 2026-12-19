@@ -1,0 +1,9 @@
+[package]
+name = "bpf-inquest-uapi"
+description = "Raw bpf() syscall bindings, UAPI layouts and object enumeration"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

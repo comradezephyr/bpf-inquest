@@ -1,0 +1,17 @@
+[package]
+name = "bpf-inquest-analyzer"
+description = "eBPF instruction decoder, fixup resolver, CFG, taint analysis and call graph"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+build = "build.rs"
+
+[dependencies]
+bpf-inquest-uapi = { path = "../bpf-inquest-uapi" }
+bpf-inquest-btf = { path = "../bpf-inquest-btf" }
+
+[dev-dependencies]
+bpf-inquest-core = { path = "../bpf-inquest-core" }
+
+[build-dependencies]

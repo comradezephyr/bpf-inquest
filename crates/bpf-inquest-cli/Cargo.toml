@@ -1,0 +1,19 @@
+[package]
+name = "bpf-inquest-cli"
+description = "bpf-inquest command line interface"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "bpf-inquest"
+path = "src/main.rs"
+
+[dependencies]
+bpf-inquest-uapi = { path = "../bpf-inquest-uapi" }
+bpf-inquest-btf = { path = "../bpf-inquest-btf" }
+bpf-inquest-analyzer = { path = "../bpf-inquest-analyzer" }
+bpf-inquest-core = { path = "../bpf-inquest-core" }
+bpf-inquest-crossview = { path = "../bpf-inquest-crossview" }
+bpf-inquest-sensor = { path = "../bpf-inquest-sensor" }

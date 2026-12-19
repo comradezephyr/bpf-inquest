@@ -1,0 +1,9 @@
+[package]
+name = "bpf-inquest-sensor"
+description = "Optional CO-RE load-time eBPF sensor (reference implementation)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

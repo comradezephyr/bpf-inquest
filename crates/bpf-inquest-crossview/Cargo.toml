@@ -1,0 +1,12 @@
+[package]
+name = "bpf-inquest-crossview"
+description = "Cross-view consistency checks XV-01..XV-07"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bpf-inquest-uapi = { path = "../bpf-inquest-uapi" }
+bpf-inquest-btf = { path = "../bpf-inquest-btf" }
+bpf-inquest-core = { path = "../bpf-inquest-core" }

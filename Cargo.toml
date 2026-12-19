@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/bpf-inquest-uapi",
+    "crates/bpf-inquest-btf",
+    "crates/bpf-inquest-analyzer",
+    "crates/bpf-inquest-core",
+    "crates/bpf-inquest-crossview",
+    "crates/bpf-inquest-sensor",
+    "crates/bpf-inquest-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/comradezephyr/bpf-inquest"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
