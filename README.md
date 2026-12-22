@@ -49,21 +49,6 @@ error, `3` degraded visibility with `--strict`.
 - `net.core.bpf_jit_harden` blinds JIT constants; it does not remove `[bpf]`
   symbols.
 
-## Status
-
-Implemented: raw object enumeration, bytecode decoding, helper/tail-call/
-subprog/kfunc resolution, CFG and taint predicates, `PROG_ARRAY` and
-`freplace` propagation, `XV-01`..`XV-07`, risk scoring, baselines, and
-JSON/NDJSON/SARIF output.
-
-Deferred: `NETLINK_ROUTE` XDP/TC correlation, cgroup2 `BPF_PROG_QUERY`,
-legacy perf-event attach scanning, bpffs token mounts, the JIT sanity audit
-and the load-time sensor (reference C only). See
-[`docs/IMPLEMENTATION_STATUS.md`](docs/IMPLEMENTATION_STATUS.md).
-
-Live privileged validation against a BPF-capable kernel has not yet been
-run; current coverage is unit tests and synthetic bytecode.
-
 ## Tests
 
 ```sh
